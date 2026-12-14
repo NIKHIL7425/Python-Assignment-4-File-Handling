@@ -1,0 +1,3 @@
+colgate | 100
+soap | 60
+cornflavour | 35kg
